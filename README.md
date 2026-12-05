@@ -4,7 +4,7 @@ The Youth Notion website, built with [Astro](https://astro.build) and no UI fram
 
 ## Local development
 
-Requires Node.js 18.20.8 or newer.
+Requires Node.js 22.23.4 or newer (the minimum supported by the current Astro version).
 
 ```sh
 npm ci
